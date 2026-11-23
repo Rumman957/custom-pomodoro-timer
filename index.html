@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,49 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
-    
+    <div class="app-container">
+        <header class="app-header">
+            <div class="app-logo-container">
+                <img src="" alt="app-logo">
+                <div class="app-name">
+                    <h1>Pomodoro Timer</h1>
+                    <p class="motto">Focus. Work. Take a break</p>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="timer-container">
+                <div class="timer-display">
+                    <div class="timer-circle">
+                        25:00
+                    </div>
+                </div>
+                <div class="timer-btns-container">
+                    <button class="time-start-btn timer-btn">Start</button>
+                    <button class="time-pause-btn timer-btn">Pause</button>
+                    <button class="time-resume-btn timer-btn">Resume</button>
+                    <button class="time-reset-btn timer-btn">Reset</button>
+                </div>
+            </section>
+            <section class="add-time-container">
+                <div class="custome-time-container">
+                    <label for="time">Custome Time: </label>
+                    <input type="number" name="time" min="1" step="1" value="25"><span>min</span>
+                    <button>+ Add</button>
+                </div>
+                <div class="recommended-times-container">
+                    <p class="title">Recommended Times</p>
+                    <button class="time-10 Recommended-time">10 min</button>
+                    <button class="time-15 Recommended-time">15 min</button>
+                    <button class="time-20 Recommended-time">20 min</button>
+                    <button class="time-25 Recommended-time">25 min</button>
+                    <button class="time-30 Recommended-time">30 min</button>
+                </div>
+            </section>
+        </main>
+    </div>
 </body>
+
 </html>

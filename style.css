@@ -1,3 +1,30 @@
 * {
     box-sizing: border-box;
+    /* outline: 1px solid; */
+}
+
+.app-container {
+    width: max-content;
+    margin-inline: auto;
+    border: 1px solid;
+    padding: 1rem;
+}
+.app-logo {
+    width: 40px;
+}
+.app-header .app-logo-container {
+    display: flex;
+}
+.timer-circle {
+    width: 150px;
+    height: 150px;
+    border: 1px solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.timer-circle .time {
+    font-size: 2rem;
 }
